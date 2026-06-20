@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects — Pranav Anand</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>"/>
+  <style>/* SAFETY-NET */ body{opacity:0;transition:opacity .35s ease} body.page-visible{opacity:1} @media(prefers-reduced-motion:reduce){body{opacity:1!important}}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="stylesheet" href="css/pages.css"/>
+</head>
+<body>
+<div class="noise"></div>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-brand">PA<span class="dot">.</span></a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="images/projects/lokesh CV.pdf" target="_blank" class="nav-cta">Resume ↗</a>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="about.html" class="mob-link">About</a></li>
+    <li><a href="experience.html" class="mob-link">Experience</a></li>
+    <li><a href="projects.html" class="mob-link">Projects</a></li>
+    <li><a href="skills.html" class="mob-link">Skills</a></li>
+    <li><a href="education.html" class="mob-link">Education</a></li>
+    <li><a href="contact.html" class="mob-link">Contact</a></li>
+  </ul>
+</div>
+
+<div class="page-wrapper">
+  <div class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-glow"></div>
+    <div class="page-number reveal-fade" style="--delay:0.1s">03 &nbsp;/&nbsp; Projects</div>
+    <h1 class="page-title reveal-up" style="--delay:0.2s">What I've <span class="accent">Built</span></h1>
+    <p class="page-desc reveal-up" style="--delay:0.3s">A collection of AI systems, generative models, and intelligent pipelines — each solving a real problem.</p>
+  </div>
+
+  <div class="page-content">
+    <div class="projects-filter reveal-up" style="--delay:0.1s">
+      <button class="filter-btn active" data-cat="all">All Projects</button>
+      <button class="filter-btn" data-cat="llm">LLM / Agents</button>
+      <button class="filter-btn" data-cat="cv">Computer Vision</button>
+      <button class="filter-btn" data-cat="gen">Generative AI</button>
+    </div>
+
+    <div class="projects-page-grid">
+
+      <a href="blog-post.html?post=finetuning-llama-for-prompt-generation" class="proj-full-card reveal-up" style="--delay:0.1s" data-cat="gen">
+        <div class="proj-img-area">
+          <img src="images/projects/shoe_convo.png" alt="Shoe Design Generator" loading="lazy"/>
+          <div class="proj-cat-badge">Generative AI · LLM Fine-tuning</div>
+        </div>
+        <div class="proj-body">
+          <h3>AI-Powered Shoe Design Generator</h3>
+          <p>A generative AI assistant that transforms abstract user conversations into context-aware shoe designs. Fine-tuned LLaMA 3.2 3B to generate precise Stable Diffusion v2 prompts, bridging the gap between natural language and visual output. Designed as a scalable solution for the footwear industry — from automated concept design to personalized retail applications.</p>
+          <div class="proj-tech-row">
+            <span>LLaMA 3.2 3B</span><span>Stable Diffusion v2</span><span>LangChain</span>
+            <span>LoRA Fine-tuning</span><span>Prompt Engineering</span>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-period">Jul 2025 – Aug 2025</span>
+            <div style="display:flex;gap:1rem;align-items:center;">
+              <span class="proj-link" style="color:var(--accent2)">Read Full Story →</span>
+              <span class="proj-link" onclick="event.preventDefault();event.stopPropagation();window.open('https://github.com/pranavoffi','_blank')">GitHub ↗</span>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <a href="blog-post.html?post=pix2pix-satellite-image-translation" class="proj-full-card reveal-up" style="--delay:0.15s" data-cat="cv">
+        <div class="proj-img-area">
+          <img src="images/projects/pix2pix3.jpg" alt="Pix2Pix GAN" loading="lazy"/>
+          <div class="proj-cat-badge">Computer Vision · GANs</div>
+        </div>
+        <div class="proj-body">
+          <h3>Satellite Image Translation — Pix2Pix GAN</h3>
+          <p>Custom-trained U-Net generator paired with a PatchGAN discriminator for real-time satellite imagery translation into map-style renderings. Deployed via Streamlit for interactive inference. Achieved model stability and visual coherence in complex multi-feature satellite scenes, targeting GIS and urban planning workflows at scale.</p>
+          <div class="proj-tech-row">
+            <span>GANs</span><span>U-Net</span><span>PatchGAN</span><span>PyTorch</span><span>Streamlit</span>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-period">June 2025</span>
+            <div style="display:flex;gap:1rem;align-items:center;">
+              <span class="proj-link" style="color:var(--accent2)">Read Full Story →</span>
+              <span class="proj-link" onclick="event.preventDefault();event.stopPropagation();window.open('https://github.com/pranavoffi','_blank')">GitHub ↗</span>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <a href="blog-post.html?post=styleai-fashion-recommendation-pipeline" class="proj-full-card reveal-up" style="--delay:0.2s" data-cat="llm">
+        <div class="proj-img-area">
+          <div class="proj-img-placeholder">StyleAI</div>
+          <div class="proj-cat-badge">Multi-modal · Knowledge Graphs</div>
+        </div>
+        <div class="proj-body">
+          <h3>StyleAI — Personalized Fashion Recommendation</h3>
+          <p>A 5-stage AI pipeline: YOLOv8 segmentation splits user photos into face and body crops → fine-tuned VLMs (LLaVA 7B + Gemma 3) analyze them → 5 parallel MLP encoders fuse outputs into a 512D user state vector → 2-layer RGCN Fashion Knowledge Graph scores recommendations → Llama 3.1 8B drives multi-turn conversation over WebSocket streaming.</p>
+          <div class="proj-tech-row">
+            <span>YOLOv8</span><span>LLaVA 7B</span><span>Gemma 3</span><span>RGCN</span>
+            <span>Llama 3.1 8B</span><span>FastAPI</span><span>WebSocket</span>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-period">2025</span>
+            <div style="display:flex;gap:1rem;align-items:center;">
+              <span class="proj-link" style="color:var(--accent2)">Read Full Story →</span>
+              <span class="proj-link" onclick="event.preventDefault();event.stopPropagation();window.open('https://github.com/pranavoffi','_blank')">GitHub ↗</span>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <a href="blog-post.html?post=building-dual-agent-sales-intelligence" class="proj-full-card reveal-up" style="--delay:0.25s" data-cat="llm">
+        <div class="proj-img-area">
+          <img src="images/projects/Retrivel.png" alt="Sales Intelligence" loading="lazy"/>
+          <div class="proj-cat-badge">Agentic RAG · Multi-Agent</div>
+        </div>
+        <div class="proj-body">
+          <h3>Sales Intelligence — Dual-Agent System</h3>
+          <p>Production dual-agent pipeline built with LangGraph: a deterministic Sales Agent (extract → query → retrieve → synthesize) plus a context-aware RAG Chatbot with query rewriting. Hybrid retrieval over Qdrant Cloud with dense + sparse vectors and cross-encoder reranking. Full OpenTelemetry instrumentation for production observability.</p>
+          <div class="proj-tech-row">
+            <span>LangGraph</span><span>Qdrant</span><span>Dense + Sparse</span>
+            <span>Cross-encoder</span><span>OpenTelemetry</span><span>Streamlit</span>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-period">Dec 2025 – Mar 2026</span>
+            <div style="display:flex;gap:1rem;align-items:center;">
+              <span class="proj-link" style="color:var(--accent2)">Read Full Story →</span>
+              <span class="proj-link" onclick="event.preventDefault();event.stopPropagation();window.open('https://github.com/pranavoffi','_blank')">GitHub ↗</span>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <a href="blog-post.html?post=exploring-gan-architectures-image-synthesis" class="proj-full-card reveal-up" style="--delay:0.3s" data-cat="gen">
+        <div class="proj-img-area">
+          <img src="images/projects/igan1.png" alt="GAN Project" loading="lazy"/>
+          <div class="proj-cat-badge">Generative AI · Image Synthesis</div>
+        </div>
+        <div class="proj-body">
+          <h3>Image Generation with GANs</h3>
+          <p>Explored advanced GAN architectures for high-fidelity image synthesis. Implemented and compared multiple GAN variants, studying training dynamics, mode collapse prevention, and visual quality metrics. Applied to real-world generative design tasks.</p>
+          <div class="proj-tech-row">
+            <span>GANs</span><span>PyTorch</span><span>TensorFlow</span><span>Image Synthesis</span>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-period">2025</span>
+            <div style="display:flex;gap:1rem;align-items:center;">
+              <span class="proj-link" style="color:var(--accent2)">Read Full Story →</span>
+              <span class="proj-link" onclick="event.preventDefault();event.stopPropagation();window.open('https://github.com/pranavoffi','_blank')">GitHub ↗</span>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <a href="blog-post.html?post=ai-feedback-analysis-sentiment-pipeline" class="proj-full-card reveal-up" style="--delay:0.35s" data-cat="llm">
+        <div class="proj-img-area">
+          <img src="images/projects/feedback1.png" alt="Feedback Analysis" loading="lazy"/>
+          <div class="proj-cat-badge">NLP · Sentiment Analysis</div>
+        </div>
+        <div class="proj-body">
+          <h3>AI Feedback Analysis System</h3>
+          <p>Intelligent feedback processing pipeline leveraging LLMs and NLP techniques for sentiment analysis, topic extraction, and actionable insight generation from unstructured user feedback data. Built for scalable enterprise deployment.</p>
+          <div class="proj-tech-row">
+            <span>LLMs</span><span>NLP</span><span>Sentiment Analysis</span><span>Python</span><span>Streamlit</span>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-period">2025</span>
+            <div style="display:flex;gap:1rem;align-items:center;">
+              <span class="proj-link" style="color:var(--accent2)">Read Full Story →</span>
+              <span class="proj-link" onclick="event.preventDefault();event.stopPropagation();window.open('https://github.com/pranavoffi','_blank')">GitHub ↗</span>
+            </div>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 <span class="accent">Pranav Anand</span> · Chennai, Tamil Nadu</p>
+</footer>
+<script src="js/pages.js"></script>
+</body>
+</html>

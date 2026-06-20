@@ -1,0 +1,61 @@
+# ─────────────────────────────────────────────────────────
+# Decap CMS config — GitHub backend (direct, no Netlify Identity)
+# Netlify Identity is deprecated (Feb 2025). This uses GitHub OAuth directly.
+# ─────────────────────────────────────────────────────────
+backend:
+  name: github
+  repo: YOUR_GITHUB_USERNAME/YOUR_REPO_NAME   # ← Replace this
+  branch: main
+
+media_folder: "images/projects"
+public_folder: "images/projects"
+
+collections:
+  - name: "blogs"
+    label: "Blog Posts"
+    files:
+      - name: "all_blogs"
+        label: "All Blog Posts"
+        file: "_data/blogs.json"
+        fields:
+          - name: "blogs"
+            label: "Blog Posts"
+            label_singular: "Blog Post"
+            widget: "list"
+            fields:
+              - { label: "Slug (URL key, no spaces)", name: "slug", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Publish Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
+              - { label: "Read Time", name: "readTime", widget: "string", default: "5 min read", required: false }
+              - label: "Linked Project (optional)"
+                name: "project"
+                widget: "select"
+                required: false
+                options:
+                  - { label: "None (Standalone Post)", value: "" }
+                  - { label: "Sales Intelligence System", value: "sales-intelligence" }
+                  - { label: "Satellite GAN", value: "satellite-gan" }
+                  - { label: "Shoe Design Generator", value: "shoe-design-generator" }
+                  - { label: "StyleAI", value: "styleai" }
+                  - { label: "GAN Image Generation", value: "gan-image-generation" }
+                  - { label: "Feedback Analysis", value: "feedback-analysis" }
+              - { label: "Cover Image", name: "cover", widget: "image", required: false }
+              - { label: "Excerpt", name: "excerpt", widget: "text" }
+              - label: "Tags"
+                name: "tags"
+                widget: "list"
+                field: { label: "Tag", name: "tag", widget: "string" }
+              - { label: "Content (Markdown)", name: "content", widget: "markdown" }
+
+  - name: "projects"
+    label: "Projects"
+    folder: "_projects"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Project Name", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Project URL", name: "url", widget: "string", required: false }
+      - { label: "Thumbnail Image", name: "image", widget: "image", required: false }
+      - { label: "Tech Used", name: "tech", widget: "string", required: false }
+      - { label: "Period", name: "period", widget: "string", required: false }
